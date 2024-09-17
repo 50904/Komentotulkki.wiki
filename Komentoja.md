@@ -23,7 +23,7 @@ Esimerkiksi Remove-Item poistaa sekä hakemistoja, että tiedostoja. Siksi siihe
 Komentotulkissa, PowerShell-scripteissä ja Linux-terminaalissa käytetään ohjausmerkkejä. Ne ilmenevät seuraavasta taulukosta
 
 | Symboli | Suomi | Ruotsi | Englanti | Käyttötarkoitus |
-|---|---|---|---|
+|---|---|---|---|---|
 `|` | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle 
 `>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
 
