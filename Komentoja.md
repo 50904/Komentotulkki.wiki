@@ -24,8 +24,15 @@ Komentotulkissa, PowerShell-scripteissä ja Linux-terminaalissa käytetään ohj
 
 | Symboli | Suomi | Ruotsi | Englanti | Käyttötarkoitus |
 |---|---|---|---|---|
-&#124; | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle 
-`>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
+&#124; | putki(tus) | pipe(line) | komennon tulosten ohjaaminen seuraavalle komennolle 
+> | uudelleen ohjaus | redirect | komennon tulosten ohjaaminen tiedostoon
+< | tiedoston luku | read | komennon syötteen lukeminen tiedostoista (ei toimi kaikkien komentojen yhteydessä)
+. | nykyinen hakemisto | current directory | viitataan siihen hakemistoon, jossa ollaan. Tarvitaan esim. `.ps1`-tiedostojen ajamiseen, esim. `.\Activate.ps1`
+.. | isäntähakemisto | parent directory | käytetään siirryttäessä ylemmän tason hakemistoon `cd ..`
+~ | kotihakemisto | home directory | Windows: käyttäjän profiilipolku, Linux käyttäjän Home-kansio
+$ | dollari | dollar | muuttujan tunniste, esim. `$FileName`
+& | et-merkki | and sign | ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
+
 
 Tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy
 https://github.com/MikaVainio/Powershell/wiki
