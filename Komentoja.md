@@ -24,7 +24,7 @@ Komentotulkissa, PowerShell-scripteissä ja Linux-terminaalissa käytetään ohj
 
 | Symboli | Suomi | Ruotsi | Englanti | Käyttötarkoitus |
 |---|---|---|---|---|
-&#124 | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle 
+` | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle 
 `>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
 
 Tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy
