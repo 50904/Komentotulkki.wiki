@@ -19,5 +19,5 @@ Esimerkiksi Remove-Item poistaa sekä hakemistoja, että tiedostoja. Siksi siihe
 
 > 💡 : PowerShell mahdollistaa myös CMD-kometojen ja ohjelmien suorittamisen `&`-merkin avulla, esim. `&Excel` tai `&Excel.exe` käynnistää Excel-sovelluksen.
 
- 
+Tarkempia ohjeita PowerShell-skriptien 
 
