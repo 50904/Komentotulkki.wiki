@@ -19,5 +19,14 @@ Esimerkiksi Remove-Item poistaa sekä hakemistoja, että tiedostoja. Siksi siihe
 
 > 💡 : PowerShell mahdollistaa myös CMD-kometojen ja ohjelmien suorittamisen `&`-merkin avulla, esim. `&Excel` tai `&Excel.exe` käynnistää Excel-sovelluksen.
 
-Tarkempia ohjeita PowerShell-skriptien 
+## Ohjausmerkit
+Komentotulkissa, PowerShell-scripteissä ja Linux-terminaalissa käytetään ohjausmerkkejä. Ne ilmenevät seuraavasta taulukosta
+
+| Symboli | Suomi | Ruotsi | Englanti | Käyttötarkoitus |
+|---|---|---|---|
+`|` | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle 
+`>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
+
+Tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy
+https://github.com/MikaVainio/Powershell/wiki
 
